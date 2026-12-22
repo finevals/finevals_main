@@ -1,4 +1,4 @@
-/* FinEvals.ai homepage. Standalone: does not depend on Bootstrap or style.css. */
+/* FinEvals.ai homepage and shared styles (the blog loads this too). */
 
 :root {
   color-scheme: light;
