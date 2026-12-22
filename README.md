@@ -11,8 +11,9 @@ root (see `CNAME`).
 | `blog/index.html` | Blog listing page. |
 | `_posts/` | Blog posts, one Markdown file each. |
 | `_layouts/` | Shared page shell (`default.html`) and post template (`post.html`). |
-| `assets/css/style.css` | Vendor template stylesheet — avoid editing. |
-| `assets/css/finevals.css` | Our overrides on top of the template. |
+| `assets/css/home.css` | Homepage styles. Standalone, no Bootstrap. |
+| `assets/css/style.css` | Vendor template stylesheet, used by the blog — avoid editing. |
+| `assets/css/finevals.css` | Our overrides on top of the template, used by the blog. |
 | `_config.yml` | Jekyll configuration. |
 
 ## Adding a blog post
